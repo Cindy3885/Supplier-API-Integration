@@ -531,9 +531,11 @@ POSTMAN:
 
 ![Supplier Feed Status and Quantity Live Sync](supplier%20feed%20status%20and%20quantity%20live%20sync.png)
 
-SHOPIFY STORE:
+SHOPIFY STORE BACKEND:
 
 ![Shopify Stock Sync Update Final](shopify%20stock%20sync%20update%20final.png)
+
+SHOPIFY STOREFRONT:
 
 
 # 16. Project Summary
