@@ -501,7 +501,7 @@ Supplier and client identities have been intentionally anonymised in this portfo
 
 # 15. Project Evidence
 
-![Response JSON](https://raw.githubusercontent.com/Cindy3885/Supplier-API-Intergration/main/response%20json.png)
+![Response JSON](response%20json.png)
 
 ![Live API Customer Login Postman](./Live20%API20%customer20%login20%powershell.png)
 
