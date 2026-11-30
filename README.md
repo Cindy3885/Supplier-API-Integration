@@ -501,10 +501,15 @@ Supplier and client identities have been intentionally anonymised in this portfo
 
 # 15. Project Evidence
 
+POSTMAN:
 
 ![Live API Customer Login](Live%20API%20customer%20login%20postman.png)
 
+POWERSHELL:
+
 ![Supplier Import PowerShell](supplier%20import%20powershell.png)
+
+CUSTOM BUILT POWERSHELL DATA EXTRACTOR TOOL FOR PRECISE PRODUCT DETAILS SOURCING:
 
 ![Supplier Image Extractor Built](supplier_image_extractor_built.jpeg)
 
