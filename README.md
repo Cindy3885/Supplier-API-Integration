@@ -501,20 +501,28 @@ Supplier and client identities have been intentionally anonymised in this portfo
 
 # 15. Project Evidence
 
-![Live API Customer Login Postman](Live20%API20%customer20%login20%postman.png)
+
+![Live API Customer Login](Live%20API%20customer%20login%20postman.png)
+
+![Supplier Import PowerShell](supplier%20import%20powershell.png)
+
+![Supplier Image Extractor Built](supplier_image_extractor_built.jpeg)
 
 ![Response JSON](response%20json.png)
 
-![Supplier Import Powershell file](supplier20%import20%powershell.png)
+![Supplier Sync Current Version](Supplier-Sync-Current-Version.png)
 
+![Supplier Sync Installation Details](Supplier-Sync-Installation-Details.png)
 
+![Shopify API Connection Successful](shopify%20api%20connection%20successful.png)
 
+![Shopify API Authentication Success](shopify-api-authentication-success.png)
 
+![Supplier to Shopify Test Sync](supplier%20to%20shopify%20test%20sync.png)
 
+![Supplier Feed Status and Quantity Live Sync](supplier%20feed%20status%20and%20quantity%20live%20sync.png)
 
-
-
-
+![Shopify Stock Sync Update Final](shopify%20stock%20sync%20update%20final.png)
 
 
 # 16. Project Summary
