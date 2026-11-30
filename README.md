@@ -539,9 +539,9 @@ SHOPIFY STORE BACKEND:
 
 SHOPIFY STOREFRONT:
 
-![Shopify Storefront 1](storefront.png)
+![Shopify Storefront](storefront.png)
 
-![Shopify Storefront 2](storefront%202.png)
+![Shopify Storefront](storefront%202.png)
 
 
 # 16. Project Summary
