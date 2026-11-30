@@ -515,6 +515,8 @@ CUSTOM BUILT POWERSHELL DATA EXTRACTOR TOOL FOR PRECISE PRODUCT DETAILS SOURCING
 
 ![Response JSON](response%20json.png)
 
+SHOPIFY DEV STORE:
+
 ![Supplier Sync Current Version](Supplier-Sync-Current-Version.png)
 
 ![Supplier Sync Installation Details](Supplier-Sync-Installation-Details.png)
