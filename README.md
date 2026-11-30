@@ -501,11 +501,11 @@ Supplier and client identities have been intentionally anonymised in this portfo
 
 # 15. Project Evidence
 
-![Live API Customer Login Postman](screenshots/Live API customer login powershell.png)
+![Live API Customer Login Postman](Live API customer login powershell.png)
 
-![Response JSON file](screenshots/response json.png)
+![Response JSON file](response json.png)
 
-![Supplier Import Powershell file](screenshots/supplier import powershell.png)
+![Supplier Import Powershell file](supplier import powershell.png)
 
 
 
