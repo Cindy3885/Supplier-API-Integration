@@ -535,7 +535,13 @@ SHOPIFY STORE BACKEND:
 
 ![Shopify Stock Sync Update Final](shopify%20stock%20sync%20update%20final.png)
 
+![Shopify Backend](backend.png)
+
 SHOPIFY STOREFRONT:
+
+![Shopify Storefront 1](storefront.png)
+
+![Shopify Storefront 2](storefront%202.png)
 
 
 # 16. Project Summary
