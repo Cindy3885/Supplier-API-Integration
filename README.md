@@ -7,7 +7,7 @@ A practical e-commerce integration project connecting an external supplier API t
 
 The project demonstrates how supplier product data can be retrieved from a live API, extracted, processed, mapped to Shopify product variants and automatically transferred into Shopify inventory through the Shopify GraphQL Admin API.
 
-The integration was developed and tested using Postman, JSON, PowerShell and Shopify's Admin API.
+The integration was developed and tested using Postman, JSON, PowerShell and Shopify's Admin API. See #15 for project screenshots.
 
 ---
 
@@ -500,6 +500,8 @@ Supplier and client identities have been intentionally anonymised in this portfo
 ---
 
 # 15. Project Evidence
+
+
 
 
 
