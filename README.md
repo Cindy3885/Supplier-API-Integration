@@ -489,110 +489,21 @@ An HTTP success response alone does not necessarily confirm that all GraphQL ope
 - API response validation.
 - Inventory verification inside Shopify Admin.
 
-### Further automation and production improvements
-
-- Scheduled recurring execution.
-- Background synchronisation without manually initiating the workflow.
-- Full supplier catalogue synchronisation.
-- Automated processing of additional products.
-- Incremental updates instead of processing the entire catalogue.
-- Production deployment.
-- Automated monitoring and alerting.
-- More comprehensive error recovery and retry infrastructure.
-
-The automated inventory update workflow was implemented and successfully tested.
-
-The current demonstration was initiated through Postman. Scheduled recurring execution and unattended production deployment have not yet been implemented.
-
-This distinction separates the successful automated processing and inventory transfer from future deployment and scheduling work.
-
 ---
 
-# 14. Future Development
-
-Potential improvements to the integration include:
-
-- Automated scheduled supplier feed retrieval.
-- Processing multiple products in batches.
-- Incremental updates instead of processing the entire catalogue.
-- Automated product and variant matching.
-- Inventory comparison before updates.
-- Handling different supplier stock conventions.
-- Logging successful and failed updates.
-- Retry mechanisms for failed API requests.
-- API rate-limit handling.
-- Monitoring and reporting.
-- Scheduled inventory synchronisation.
-- Secure production credential management.
-- Production deployment.
-
-A production implementation would also require appropriate validation and safeguards to ensure supplier quantities are interpreted correctly across different product categories and stock models.
-
----
-
-# 15. Security & Data Protection
+# 14. Security & Data Protection
 
 This repository is intended to document the integration workflow without exposing private supplier or client information.
-
-No private authentication credentials should be committed to the repository.
-
-Sensitive information includes:
-
-- Passwords.
-- API tokens.
-- Access credentials.
-- Private supplier information.
-- Customer data.
-- Confidential product catalogue data.
-- Store-specific secrets.
-
-Credentials should be stored using secure environment variables or an appropriate secrets-management solution.
 
 Supplier and client identities have been intentionally anonymised in this portfolio project.
 
 ---
 
-# 16. Project Evidence
+# 15. Project Evidence
 
-Screenshots can be added to the repository to demonstrate the integration and its results.
 
-Recommended evidence:
 
-1. Supplier authentication request and successful response.
-2. Supplier product feed request and successful response.
-3. Extracted product JSON dataset.
-4. Supplier product and stock structure.
-5. Shopify variant mapping.
-6. Automated inventory update workflow.
-7. Postman inventory mutation result.
-8. API response showing 114 variants submitted and zero errors.
-9. Shopify Admin showing the updated inventory.
-
-### Suggested repository structure
-
-```text
-Supplier-API-Integration/
-│
-├── README.md
-│
-└── screenshots/
-    ├── supplier-authentication.png
-    ├── supplier-product-feed.png
-    ├── product-data-extraction.png
-    ├── supplier-data-mapping.png
-    ├── shopify-variant-mapping.png
-    ├── automated-inventory-workflow.png
-    ├── inventory-update-result.png
-    └── shopify-inventory-verification.png
-```
-
-Only screenshots that have actually been captured should be added.
-
-Private credentials, tokens and confidential supplier information should be hidden before screenshots are uploaded.
-
----
-
-# 17. Project Summary
+# 16. Project Summary
 
 This project demonstrates the establishment and successful execution of a supplier-to-Shopify API integration.
 
