@@ -515,11 +515,13 @@ CUSTOM BUILT POWERSHELL DATA EXTRACTOR TOOL FOR PRECISE PRODUCT DETAILS SOURCING
 
 ![Response JSON](response%20json.png)
 
-SHOPIFY DEV STORE:
+SHOPIFY DEV:
 
 ![Supplier Sync Current Version](Supplier-Sync-Current-Version.png)
 
 ![Supplier Sync Installation Details](Supplier-Sync-Installation-Details.png)
+
+POSTMAN:
 
 ![Shopify API Connection Successful](shopify%20api%20connection%20successful.png)
 
@@ -528,6 +530,8 @@ SHOPIFY DEV STORE:
 ![Supplier to Shopify Test Sync](supplier%20to%20shopify%20test%20sync.png)
 
 ![Supplier Feed Status and Quantity Live Sync](supplier%20feed%20status%20and%20quantity%20live%20sync.png)
+
+SHOPIFY STORE:
 
 ![Shopify Stock Sync Update Final](shopify%20stock%20sync%20update%20final.png)
 
