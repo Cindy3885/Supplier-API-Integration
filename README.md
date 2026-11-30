@@ -503,7 +503,7 @@ Supplier and client identities have been intentionally anonymised in this portfo
 
 ![Live API Customer Login Postman](Live20%API20%customer20%login20%powershell.png)
 
-![Response JSON file](response20%json.png)
+![Response JSON file](main/response20%json.png)
 
 ![Supplier Import Powershell file](supplier20%import20%powershell.png)
 
